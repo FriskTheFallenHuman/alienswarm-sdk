@@ -1,6 +1,6 @@
 #include "cbase.h"
-#include "vgui/ivgui.h"
-#include <vgui/vgui.h>
+#include "vgui/IVGui.h"
+#include <vgui/VGUI.h>
 #include <vgui_controls/Controls.h>
 #include <vgui_controls/Label.h>
 #include <vgui_controls/Button.h>
@@ -9,10 +9,10 @@
 #include "asw_mission_chooser_list.h"
 #include "asw_mission_chooser_entry.h"
 #include "asw_difficulty_chooser.h"
-#include "FileSystem.h"
-#include "ServerOptionsPanel.h"
+#include "filesystem.h"
+#include "serveroptionspanel.h"
 #include <vgui_controls/Panel.h>
-#include <vgui/isurface.h>
+#include <vgui/ISurface.h>
 #include <vgui/IInput.h>
 #include "ienginevgui.h"
 

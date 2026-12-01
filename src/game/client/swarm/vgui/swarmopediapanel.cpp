@@ -1,6 +1,6 @@
 #include "cbase.h"
-#include "vgui/ivgui.h"
-#include <vgui/vgui.h>
+#include "vgui/IVGui.h"
+#include <vgui/VGUI.h>
 #include <vgui_controls/Controls.h>
 #include <vgui_controls/Button.h>
 #include <vgui_controls/TextImage.h>
@@ -8,11 +8,11 @@
 #include <vgui_controls/PanelListPanel.h>
 #include <vgui_controls/HTML.h>
 #include <vgui_controls/ScrollBar.h>
-#include "FileSystem.h"
+#include "filesystem.h"
 #include <vgui_controls/Panel.h>
-#include <vgui/isurface.h>
-#include "SwarmopediaPanel.h"
-#include "SwarmopediaTopics.h"
+#include <vgui/ISurface.h>
+#include "swarmopediapanel.h"
+#include "swarmopediatopics.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

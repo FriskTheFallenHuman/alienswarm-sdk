@@ -18,11 +18,11 @@
 #include "voice_status.h"
 #include "glow_overlay.h"
 #include "materialsystem/imesh.h"
-#include "materialsystem/ITexture.h"
-#include "materialsystem/IMaterial.h"
-#include "materialsystem/IMaterialVar.h"
+#include "materialsystem/itexture.h"
+#include "materialsystem/imaterial.h"
+#include "materialsystem/imaterialvar.h"
 #include "materialsystem/imaterialsystem.h"
-#include "DetailObjectSystem.h"
+#include "detailobjectsystem.h"
 #include "tier0/vprof.h"
 #include "tier1/mempool.h"
 #include "vstdlib/jobthread.h"
@@ -45,7 +45,7 @@
 #include "ScreenSpaceEffects.h"
 #include "toolframework_client.h"
 #include "c_func_reflective_glass.h"
-#include "keyvalues.h"
+#include "KeyValues.h"
 #include "renderparm.h"
 #include "modelrendersystem.h"
 #include "vgui/ISurface.h"
@@ -3869,7 +3869,7 @@ static void DrawClippedDepthBox( IClientRenderable *pEnt, float *pClipPlane )
 		if( j == 3 ) //not enough lines to even form a triangle
 			continue;
 
-		float *pStartPoint;
+		float *pStartPoint = NULL;
 		float *pTriangleFanPoints[4]; //at most, one of our fans will have 5 points total, with the first point being stored separately as pStartPoint
 		int iTriangleFanPointCount = 1; //the switch below creates the first for sure
 		

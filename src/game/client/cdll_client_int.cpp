@@ -22,23 +22,23 @@
 #include "enginesprite.h"
 #include "networkstringtable_clientdll.h"
 #include "voice_status.h"
-#include "FileSystem.h"
+#include "filesystem.h"
 #include "c_te_legacytempents.h"
 #include "c_rope.h"
-#include "engine/IShadowMgr.h"
+#include "engine/ishadowmgr.h"
 #include "engine/IStaticPropMgr.h"
 #include "hud_basechat.h"
 #include "hud_crosshair.h"
 #include "view_shared.h"
 #include "env_wind_shared.h"
 #include "detailobjectsystem.h"
-#include "soundEnvelope.h"
+#include "soundenvelope.h"
 #include "c_basetempentity.h"
 #include "materialsystem/imaterialsystemstub.h"
-#include "vguimatsurface/IMatSystemSurface.h"
+#include "VGuiMatSurface/IMatSystemSurface.h"
 #include "materialsystem/imaterialsystemhardwareconfig.h"
 #include "c_soundscape.h"
-#include "engine/IVDebugOverlay.h"
+#include "engine/ivdebugoverlay.h"
 #include "vguicenterprint.h"
 #include "iviewrender_beams.h"
 #include "tier0/vprof.h"
@@ -48,7 +48,7 @@
 #include "usermessages.h"
 #include "gamestringpool.h"
 #include "c_user_message_register.h"
-#include "igameuifuncs.h"
+#include "IGameUIFuncs.h"
 #include "saverestoretypes.h"
 #include "saverestore.h"
 #include "physics_saverestore.h"
@@ -64,7 +64,7 @@
 #include "bitmap/tgawriter.h"
 #include "c_world.h"
 #include "perfvisualbenchmark.h"	
-#include "soundemittersystem/isoundemittersystembase.h"
+#include "SoundEmitterSystem/isoundemittersystembase.h"
 #include "hud_closecaption.h"
 #include "colorcorrectionmgr.h"
 #include "physpropclientside.h"
@@ -136,8 +136,17 @@
 
 #endif
 
-#include "tier1/UtlDict.h"
+#include "tier1/utldict.h"
 #include "keybindinglistener.h"
+
+// P7: Visual Studio 2015 and onwards made the following function undefined, breaking the current jpeglib version.
+//     If you want to get rid of this, update jpeglib or recompile it on a recent Visual Studio version.
+#if (defined( _MSC_VER ) && _MSC_VER >= 1900)
+FILE _iob[] = { *stdin, *stdout, *stderr };
+extern "C" FILE * __cdecl __iob_func(void) {
+	return _iob;
+}
+#endif /* _MSC_VER >= 1900 */
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

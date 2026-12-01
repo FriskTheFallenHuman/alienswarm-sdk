@@ -1,15 +1,15 @@
-//========= Copyright © 1996-2005, Valve Corporation, All rights reserved. ============//
+//========= Copyright ï¿½ 1996-2005, Valve Corporation, All rights reserved. ============//
 //
 // Purpose: 
 //
 // $NoKeywords: $
 //=============================================================================//
 #include "cbase.h"
-#include "mathlib/VMatrix.h"
-#include "FunctionProxy.h"
-#include "materialsystem/IMaterialVar.h"
+#include "mathlib/vmatrix.h"
+#include "functionproxy.h"
+#include "materialsystem/imaterialvar.h"
 #include <KeyValues.h>
-#include "materialsystem/IMaterial.h"
+#include "materialsystem/imaterial.h"
 
 #include "imaterialproxydict.h"
 // memdbgon must be the last include file in a .cpp file!!!

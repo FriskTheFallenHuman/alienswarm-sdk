@@ -25,11 +25,11 @@ using namespace vgui;
 #include "asw_marine_profile.h"
 #include "c_asw_marine_resource.h"
 #include "asw_vgui_door_tooltip.h"
-#include "ConVar.h"
+#include "convar.h"
 #include "tier0/vprof.h"
 #include "iasw_client_vehicle.h"
-#include "engine/IVDebugOverlay.h"
-#include "vguimatsurface/imatsystemsurface.h"
+#include "engine/ivdebugoverlay.h"
+#include "VGuiMatSurface/IMatSystemSurface.h"
 #include "asw_input.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

@@ -11,17 +11,17 @@
 #include "tier0/icommandline.h"
 #include "igamesystem.h"
 #include "filesystem.h"
-#include <keyvalues.h>
+#include <KeyValues.h>
 #include "in_buttons.h"
-#include "engine/ienginesound.h"
+#include "engine/IEngineSound.h"
 #include "soundenvelope.h"
 #include "utldict.h"
 #include "isaverestore.h"
 #include "eventqueue.h"
 #include "saverestore_utlvector.h"
-#include "gamestats.h"
+#include "GameStats.h"
 #include "ai_basenpc.h"
-#include "sprite.h"
+#include "Sprite.h"
 #include "point_template.h"
 #include "mapentities.h"
 

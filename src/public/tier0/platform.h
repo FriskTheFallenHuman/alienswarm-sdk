@@ -280,6 +280,7 @@ typedef double				float64;
 typedef unsigned int		uint;
 
 
+/*
 // Maximum and minimum representable values
 #ifndef PLATFORM_OSX
 
@@ -304,6 +305,7 @@ typedef unsigned int		uint;
 #define  UINT64_MIN			0
 
 #endif // PLATFORM_OSX
+*/
 
 #ifndef  UINT_MIN
 #define  UINT_MIN			UINT32_MIN

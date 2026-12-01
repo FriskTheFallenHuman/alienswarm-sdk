@@ -1,4 +1,4 @@
-//========= Copyright © 1996-2005, Valve Corporation, All rights reserved. ============//
+//========= Copyright ï¿½ 1996-2005, Valve Corporation, All rights reserved. ============//
 //
 // Purpose: TrackIR handling function
 //
@@ -32,9 +32,9 @@
 #include "iviewrender.h"
 #include "convar.h"
 #include "hud.h"
-#include "vgui/isurface.h"
-#include "vgui_controls/controls.h"
-#include "vgui/cursor.h"
+#include "vgui/ISurface.h"
+#include "vgui_controls/Controls.h"
+#include "vgui/Cursor.h"
 #include "tier0/icommandline.h"
 #include "inputsystem/iinputsystem.h"
 #include "inputsystem/ButtonCode.h"
@@ -45,7 +45,7 @@
 #include "tier0/memdbgon.h"
 
 #if !defined( _X360 )
-#include "npsclient.h"
+#include "NPSClient.h"
 
 #define TIR_MAX_VALUE   	    16383
 

@@ -11,13 +11,13 @@
 #include <vgui_controls/AnimationController.h>
 #include <vgui/ILocalize.h>
 #include <filesystem.h>
-#include <keyvalues.h>
+#include <KeyValues.h>
 #include "hud_numericdisplay.h"
 #include "c_asw_player.h"
 #include "c_asw_marine.h"
 #include "asw_marine_profile.h"
 #include "c_asw_marine_resource.h"
-#include "vguimatsurface/imatsystemsurface.h"
+#include "VGuiMatSurface/IMatSystemSurface.h"
 #include "iasw_client_usable_entity.h"
 #include "asw_shareddefs.h"
 #include "precache_register.h"
@@ -30,7 +30,7 @@
 #include "clientmode_asw.h"
 #include "asw_gamerules.h"
 
-#include "ConVar.h"
+#include "convar.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

@@ -1,25 +1,25 @@
 #include "cbase.h"
-#include "CampaignPanel.h"
-#include "MissionCompleteStatsLine.h"
+#include "campaignpanel.h"
+#include "missioncompletestatsline.h"
 #include "vgui_controls/AnimationController.h"
-#include "RestartMissionButton.h"
+#include "restartmissionbutton.h"
 #include "c_asw_player.h"
 #include "c_asw_game_resource.h"
 #include "c_asw_campaign_save.h"
-#include "ObjectiveMapMarkPanel.h"
-#include "WrappedLabel.h"
+#include "objectivemapmarkpanel.h"
+#include "wrappedlabel.h"
 #include "asw_gamerules.h"
-#include "vgui/isurface.h"
-#include "SoftLine.h"
-#include "ChatEchoPanel.h"
-#include "ScanLinePanel.h"
+#include "vgui/ISurface.h"
+#include "softline.h"
+#include "chatechopanel.h"
+#include "scanlinepanel.h"
 #include <vgui_controls/ImagePanel.h>
-#include "MapEdgesBox.h"
-#include "PlayersWaitingPanel.h"
-#include "CampaignMapLocation.h"
+#include "mapedgesbox.h"
+#include "playerswaitingpanel.h"
+#include "campaignmaplocation.h"
 #include <vgui_controls/TextImage.h>
 #include <vgui/ILocalize.h>
-#include "CampaignMapSearchLights.h"
+#include "campaignmapsearchlights.h"
 #include "controller_focus.h"
 #include "clientmode_asw.h"
 #include "soundenvelope.h"
@@ -32,7 +32,7 @@
 #include "asw_briefing.h"
 #include "gameui/swarm/uigamedata.h"
 #include "nb_vote_panel.h"
-#include <vgui/IVgui.h>
+#include <vgui/IVGui.h>
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

@@ -16,12 +16,12 @@
 #include <soundflags.h>
 #include "mathlib/vector.h"
 #include <shareddefs.h>
-#include "color.h"
+#include "Color.h"
 
 #include "shake.h"
 #include "bitmap/imageformat.h"
 #include "ispatialpartition.h"
-#include "materialsystem/materialsystemutil.h"
+#include "materialsystem/MaterialSystemUtil.h"
 
 class Vector;
 class QAngle;

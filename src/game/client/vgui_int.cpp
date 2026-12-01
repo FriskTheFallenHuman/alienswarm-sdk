@@ -1,4 +1,4 @@
-//========= Copyright © 1996-2005, Valve Corporation, All rights reserved. ============//
+//========= Copyright ï¿½ 1996-2005, Valve Corporation, All rights reserved. ============//
 //
 // Purpose: 
 //
@@ -14,14 +14,14 @@
 #include "imessagechars.h"
 #include "inetgraphpanel.h"
 #include "idebugoverlaypanel.h"
-#include <vgui/isurface.h>
+#include <vgui/ISurface.h>
 #include <vgui/IVGui.h>
 #include <vgui/IInput.h>
 #include "tier0/vprof.h"
 #include "iclientmode.h"
 #include <vgui_controls/Panel.h>
 #include <KeyValues.h>
-#include "FileSystem.h"
+#include "filesystem.h"
 #include "matsys_controls/matsyscontrols.h"
 
 using namespace vgui;

@@ -1,6 +1,6 @@
 #include "cbase.h"
-#include "C_ASW_Shieldbug.h"
-#include "engine/IVDebugOverlay.h"
+#include "c_asw_shieldbug.h"
+#include "engine/ivdebugoverlay.h"
 #include "SoundEmitterSystem/isoundemittersystembase.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

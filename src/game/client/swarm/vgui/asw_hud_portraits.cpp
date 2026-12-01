@@ -22,9 +22,9 @@ using namespace vgui;
 #include "asw_gamerules.h"
 #include "asw_hud_marine_portrait.h"
 
-#include "vguimatsurface/imatsystemsurface.h"
+#include "VGuiMatSurface/IMatSystemSurface.h"
 
-#include "ConVar.h"
+#include "convar.h"
 #include "tier0/vprof.h"
 
 #include "asw_hud_portraits.h"

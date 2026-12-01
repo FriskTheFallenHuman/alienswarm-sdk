@@ -1,4 +1,4 @@
-//========= Copyright © 1996-2008, Valve Corporation, All rights reserved. ============//
+//========= Copyright ï¿½ 1996-2008, Valve Corporation, All rights reserved. ============//
 //
 // Purpose: 
 //
@@ -9,8 +9,16 @@
 
 #if !defined( NO_ENTITY_PREDICTION )
 
-#include "IGameSystem.h"
+#include "igamesystem.h"
+#ifdef WIN32
+#if (defined( _MSC_VER ) && _MSC_VER >= 1900)
+#include <typeinfo>
+#else
 #include <typeinfo.h>
+#endif
+#else
+#include <typeinfo>
+#endif
 #include "cdll_int.h"
 
 #include <memory.h>

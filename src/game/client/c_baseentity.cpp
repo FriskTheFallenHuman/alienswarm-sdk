@@ -22,7 +22,7 @@
 #include "tier0/vprof.h"
 #include "fx_line.h"
 #include "interface.h"
-#include "materialsystem/IMaterialSystem.h"
+#include "materialsystem/imaterialsystem.h"
 #include "soundinfo.h"
 #include "mathlib/vmatrix.h"
 #include "isaverestore.h"
@@ -4801,7 +4801,11 @@ C_BaseEntity *C_BaseEntity::Instance( int iEnt )
 
 #ifdef WIN32
 #pragma warning( push )
+#if (defined( _MSC_VER ) && _MSC_VER >= 1900)
+#include <typeinfo>
+#else
 #include <typeinfo.h>
+#endif
 #pragma warning( pop )
 #endif
 

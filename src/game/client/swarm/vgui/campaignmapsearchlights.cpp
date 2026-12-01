@@ -1,6 +1,6 @@
 #include "cbase.h"
-#include "CampaignMapSearchLights.h"
-#include "vgui/isurface.h"
+#include "campaignmapsearchlights.h"
+#include "vgui/ISurface.h"
 #include "asw_gamerules.h"
 #include "asw_campaign_info.h"
 #include <KeyValues.h>

@@ -15,11 +15,11 @@
 #include "iviewrender.h"
 #include "hud_basechat.h"
 #include "weapon_selection.h"
-#include <vgui/IVGUI.h>
+#include <vgui/IVGui.h>
 #include <vgui/Cursor.h>
 #include <vgui/IPanel.h>
-#include "engine/ienginesound.h"
-#include <keyvalues.h>
+#include "engine/IEngineSound.h"
+#include <KeyValues.h>
 #include <vgui_controls/AnimationController.h>
 #include "vgui_int.h"
 #include "hud_macros.h"
